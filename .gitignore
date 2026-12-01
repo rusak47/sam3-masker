@@ -1,0 +1,25 @@
+# Sub-project checkouts (have their own repos — see README "Sub-projects")
+sam3_repo/
+samurai/
+VideoMaMa/
+
+# Heavy local-only data (never commit)
+checkpoints/
+input/
+output/
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.egg-info/
+
+# Media & model weights
+*.mp4
+*.mov
+*.pt
+*.pth
+
+# Committed demo (exception)
+!demo/vidmama_mask_clean_edges.mp4
+!demo/vidmama-inverted-mask-applied-crf36.mp4
